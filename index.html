@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naten Kindekens</title>
+<meta name="description" content="Naten Kindekens: software engineer in Odoo's Accounting R&D team, MSc Computer Science (AI) from KU Leuven. Responsible for tax, reporting and e-invoicing software used by 717 companies.">
+<meta name="author" content="Naten Kindekens">
+<meta property="og:url" content="https://natenkindekens.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Naten Kindekens, Software Engineer">
+<meta property="og:description" content="Accounting R&D at Odoo. MSc Computer Science (AI), KU Leuven. Tax, reporting and e-invoicing software, with a pull towards business and finance.">
+<meta property="og:image" content="https://natenkindekens.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Geist:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, exact, editorial — a well-set staff page, not a template.
+   IDEA: a ledger. Hairline rules, monospace figures in the margin, nothing boxed.
+   PICTURE: the portrait and the numbers (717 customers, 3 countries, 7 schools) carry it.
+   COLOUR/TYPE: paper #FAFAF8, ink #141413, one ink-blue accent; Newsreader / Geist / IBM Plex Mono.
+   LAYOUT: sticky intro column left, proof of work right; one column under 900px. */
+:root{color-scheme:light;--bg:#FAFAF8;--ink:#141413;--ink2:#5C5C58;--rule:#E4E4DF;--accent:#1D4ED8;--ok:#1B7A3E;--serif:"Newsreader",Georgia,serif;--sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+:root[data-theme=dark]{color-scheme:dark;--bg:#151514;--ink:#EDEDE8;--ink2:#A3A39C;--rule:#2C2C29;--accent:#8AA8F5;--ok:#5FBF82}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--sans);overflow-x:clip}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;transition:text-decoration-color 150ms ease,color 150ms ease}
+a:hover{text-decoration-color:currentColor;color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.mono{font-family:var(--mono);font-size:13.5px;letter-spacing:0}
+.todo{font-family:var(--mono);font-size:13px;color:var(--ink2);border:1px dashed var(--ink2);padding:1px 6px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:1200px;margin:0 auto;padding:clamp(24px,5vw,72px) max(5vw,20px);display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(40px,6vw,96px)}
+.intro{position:sticky;top:clamp(24px,5vw,72px);align-self:start}
+.portrait{display:block;width:112px;height:140px;object-fit:cover;border:1px solid var(--rule);border-radius:2px;background:#ddd}
+h1{font:500 clamp(34px,4vw,44px)/1.05 var(--serif);letter-spacing:-0.01em;margin:24px 0 6px;text-wrap:balance}
+.role{font-size:17px;font-weight:500;margin:0}
+.where{color:var(--ink2);margin:2px 0 0}
+.status{display:flex;align-items:flex-start;gap:8px;margin:16px 0 0;color:var(--ink2);font-size:14.5px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);flex:none;margin-top:8px}
+.pitch{margin:20px 0 0;max-width:65ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}
+.btn{font:500 15px/1 var(--sans);color:var(--bg);background:var(--ink);border:1px solid var(--ink);padding:12px 16px;min-height:44px;border-radius:2px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;transition:background 150ms ease}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--rule)}
+.btn.ghost:hover{border-color:var(--ink);color:var(--ink);background:transparent}
+.email{margin:10px 0 0;font-size:14.5px;color:var(--ink2)}
+.links{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.links a{display:inline-block;padding:6px 0}
+nav.toc{margin:32px 0 0;border-top:1px solid var(--rule);padding-top:16px}
+nav.toc ol{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+nav.toc a{text-decoration:none;color:var(--ink2);font-size:15px;display:inline-block;padding:4px 0}
+nav.toc a:hover,nav.toc a[aria-current=true]{color:var(--accent)}
+</style>
+<div class="wrap">
+<header class="intro">
+  <img class="portrait" src="assets/naten.jpg" alt="Portrait of Naten Kindekens" width="112" height="140">
+  <h1>Naten Kindekens</h1>
+  <p class="role">Software Engineer, Accounting R&amp;D at Odoo</p>
+  <p class="where">Leuven, Belgium · CET · open to relocation</p>
+  <p class="status"><span class="dot" aria-hidden="true"></span>Open to applied AI engineering roles from 2027</p>
+  <p class="pitch">At Odoo I'm responsible for the tax, reporting and e-invoicing software that 717 companies in Slovakia, Rwanda and Botswana run their books on. Engineer by training (MSc Computer Science, AI option, KU Leuven), with a strong pull towards business and finance.</p>
+  <div class="actions">
+    <button class="btn" id="copy" type="button" data-email="naten.kindekens@gmail.com">Copy email</button>
+    <a class="btn ghost" href="Naten-Kindekens-CV.pdf">Resume (PDF)</a>
+  </div>
+  <p class="email mono" id="email-text">naten.kindekens@gmail.com</p>
+  <ul class="links">
+    <li><a href="https://www.linkedin.com/in/naten-kindekens-a94980402/">LinkedIn</a></li>
+    <li><a href="https://github.com/natenkindekens">GitHub</a></li>
+  </ul>
+  <nav class="toc" aria-label="Sections">
+    <ol>
+      <li><a href="#work">Selected work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#toolkit">Toolkit</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+<style>
+section{padding-bottom:clamp(40px,6vw,72px)}
+section+section{border-top:1px solid var(--rule);padding-top:clamp(32px,4vw,48px)}
+h2{font:500 30px/1.1 var(--serif);margin:0 0 8px}
+.lede{color:var(--ink2);margin:0 0 8px;max-width:65ch}
+.proj{border-top:1px solid var(--rule);padding:28px 0 8px;display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.proj:first-of-type{border-top:0}
+.proj header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px}
+h3{font:500 22px/1.25 var(--serif);margin:0}
+.meta{color:var(--ink2);white-space:nowrap}
+.proj dl{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:8px 20px;margin:14px 0 0;max-width:72ch}
+.proj dt{color:var(--ink2);font-size:14.5px;padding-top:2px}
+.proj dd{margin:0}
+.figs{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0;list-style:none}
+.figs b{font:500 22px/1.2 var(--mono);display:block}
+.figs span{color:var(--ink2);font-size:14px}
+.more{margin:12px 0 0;font-size:15px}
+@media (max-width:600px){.proj dl{grid-template-columns:minmax(0,1fr);gap:2px}.proj dd{margin-bottom:12px}}
+</style>
+<section id="work" aria-labelledby="work-h">
+  <h2 id="work-h">Selected work</h2>
+  <p class="lede">Production software in finance and tax, a research platform that left the lab, and a food start-up where I run the numbers.</p>
+
+  <article class="proj">
+    <header><h3>Three national accounting localisations</h3><span class="meta mono">Odoo · 2026–now</span></header>
+    <dl>
+      <dt>Context</dt>
+      <dd>Every country has its own tax rules, statutory reports and, increasingly, a mandatory national e-invoicing system. A company can only run its accounting in Odoo if its country's version of all of that is correct and kept up to date.</dd>
+      <dt>My role</dt>
+      <dd>I'm responsible for the Slovak, Rwandan and Botswanan localisations: tax configuration, statutory and tax reports, and the integrations with the national e-invoicing systems. When the law changes, I make the product follow.</dd>
+      <dt>Outcome</dt>
+      <dd>
+        <ul class="figs">
+          <li><b>717</b><span>customers on these localisations</span></li>
+          <li><b>354 · 239 · 124</b><span>Slovakia · Rwanda · Botswana</span></li>
+        </ul>
+      </dd>
+    </dl>
+  </article>
+
+  <article class="proj">
+    <header><h3>Accounting reports</h3><span class="meta mono">Odoo · 2026–now</span></header>
+    <dl>
+      <dt>Context</dt>
+      <dd>Financial and tax reports are generated from the full ledger of a company. On large databases, the way a report queries the data decides whether it loads in a moment or times out, and every new Odoo version has to carry existing reports over intact.</dd>
+      <dt>My role</dt>
+      <dd>I'm a developer in the accounting sub-team that handles the reports and the problems around them: how they interact with the database, performance issues when a customer's reports slow down, and carrying reports through version upgrades. Python, XML, JavaScript and some SQL.</dd>
+      <dt>Outcome</dt>
+      <dd><ul class="figs"><li><b>8×</b><span>faster searching in reports in the browser</span></li></ul></dd>
+    </dl>
+  </article>
+
+  <article class="proj">
+    <header><h3>RekenRangers</h3><span class="meta mono">Master's thesis · 2025–26</span></header>
+    <dl>
+      <dt>Context</dt>
+      <dd>Teachers want arithmetic practice that adapts to each pupil; researchers want to run controlled experiments in real classrooms and get clean data out.</dd>
+      <dt>My role</dt>
+      <dd>Designed and built the platform for my thesis under Prof. Tom Schrijvers: configurable exercise sets, adaptive difficulty, separate pupil and teacher views, and built-in data collection for educational research.</dd>
+      <dt>Outcome</dt>
+      <dd>
+        <ul class="figs">
+          <li><b>~200</b><span>pupils in the first pilot</span></li>
+          <li><b>7</b><span>schools</span></li>
+          <li><b>Licensed</b><span>used by KU Leuven for further research</span></li>
+        </ul>
+      </dd>
+    </dl>
+  </article>
+
+  <article class="proj">
+    <header><h3>Stoof</h3><span class="meta mono">KICK Academy · 2026–27</span></header>
+    <dl>
+      <dt>Context</dt>
+      <dd>One in three Belgian workers would rather eat a hot lunch, yet 63% have no company canteen at work. Stoof is a Belgian classic, like stoofvlees, in a box with its own heater: pull a cord, water meets quicklime, and the meal heats itself. No socket, no flame. Built in KU Leuven's KICK Entrepreneurship Academy, alongside my full-time job.</dd>
+      <dt>My role</dt>
+      <dd>One of a team of six. I'm involved in every part of the venture, with my focus on the financials: the financial feasibility, the start-up cash plan and the finance section of the pitch.</dd>
+      <dt>Outcome</dt>
+      <dd>First pitch delivered in November 2026. Next step: a bench test of the heater for time to hot, peak temperature and how long the meal stays warm.</dd>
+    </dl>
+  </article>
+</section>
+
+<style>
+.tl{list-style:none;padding:0;margin:16px 0 0}
+.tl li{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--rule)}
+.tl li:first-child{border-top:0}
+.tl time{color:var(--ink2);padding-top:3px;white-space:nowrap}
+.tl h3{font:500 18px/1.35 var(--sans)}
+.tl h3 span{font-weight:400;color:var(--ink2)}
+.tl ul{margin:6px 0 0;padding-left:1.1em;max-width:65ch}
+.tl ul li{display:list-item;border:0;padding:2px 0}
+@media (max-width:600px){.tl li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" aria-labelledby="exp-h">
+  <h2 id="exp-h">Experience</h2>
+  <ol class="tl">
+    <li>
+      <time class="mono">Oct 2026 – now</time>
+      <div>
+        <h3>Software Engineer, Accounting R&amp;D <span>· Odoo, Louvain-la-Neuve</span></h3>
+        <ul>
+          <li>Responsible for the Slovak, Rwandan and Botswanan localisations: taxes, statutory reports and e-invoicing, for 717 customers.</li>
+          <li>Developer in the accounting reports team: database interaction, performance and upgrades. Made searching in reports 8× faster.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time class="mono">Sep 2024 – now</time>
+      <div>
+        <h3>Teaching Assistant <span>· KU Leuven</span></h3>
+        <ul>
+          <li>Lead exercise sessions for first-year engineering students in Problem Solving &amp; Design and Mathematical Modelling.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time class="mono">Sep 2021 – now</time>
+      <div>
+        <h3>Private Tutor <span>· self-employed</span></h3>
+        <ul><li>Mathematics and science, from primary school to university level.</li></ul>
+      </div>
+    </li>
+    <li>
+      <time class="mono">Jan 2021 – now</time>
+      <div>
+        <h3>Food Server <span>· Auberge des Princes, Kortenberg</span></h3>
+        <ul><li>Weekends and holidays, alongside studies and work.</li></ul>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section id="education" aria-labelledby="edu-h">
+  <h2 id="edu-h">Education</h2>
+  <ol class="tl">
+    <li>
+      <time class="mono">2024 – 2026</time>
+      <div>
+        <h3>MSc Engineering: Computer Science, option AI <span>· KU Leuven</span></h3>
+        <ul>
+          <li>Magna cum laude, <span class="mono">81.6%</span>.</li>
+          <li>Thesis: RekenRangers, an adaptive arithmetic learning and research platform, now licensed and used by KU Leuven for further research.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time class="mono">2021 – 2024</time>
+      <div>
+        <h3>BSc Engineering Science, Electrical Engineering &amp; Computer Science <span>· KU Leuven</span></h3>
+        <ul>
+          <li>Magna cum laude, <span class="mono">79.6%</span>.</li>
+          <li>EAGLE: 12-person team that designed and built an autonomous drone.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time class="mono">2026 – 2027</time>
+      <div>
+        <h3>KICK Entrepreneurship Academy <span>· KU Leuven, certificate</span></h3>
+        <ul><li>Entrepreneurship programme followed alongside full-time work; building Stoof with a team of six.</li></ul>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<style>
+.kit{margin:16px 0 0;display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:0 24px}
+.kit dt,.kit dd{padding:12px 0;border-top:1px solid var(--rule);margin:0}
+.kit dt:first-of-type,.kit dd:first-of-type{border-top:0}
+.kit dt{color:var(--ink2)}
+@media (max-width:600px){.kit{grid-template-columns:minmax(0,1fr)}.kit dd{border-top:0;padding-top:0}}
+</style>
+<section id="toolkit" aria-labelledby="kit-h">
+  <h2 id="kit-h">Toolkit</h2>
+  <dl class="kit">
+    <dt>Languages</dt><dd>Python, JavaScript, XML, SQL, Java, HTML/CSS</dd>
+    <dt>Domain</dt><dd>Accounting and tax software, national e-invoicing, financial reporting, start-up finance</dd>
+    <dt>Tools</dt><dd>Git, Linux, the Odoo framework, AI coding agents (Claude Code) in daily work</dd>
+    <dt>How I work</dt><dd>Hard-working, quick to adapt and comfortable with a heavy load. I finished a master's magna cum laude while teaching, tutoring and working weekends in a restaurant, and now combine a full-time job with the KICK Academy.</dd>
+    <dt>Spoken</dt><dd>Dutch (native), English (fluent), French (intermediate)</dd>
+    <dt>Off the clock</dt><dd>Competitive quizzing in Belgium, football with KV Tervuren-Duisburg, triathlon, electric guitar</dd>
+  </dl>
+</section>
+
+<style>
+footer{border-top:1px solid var(--rule);padding:32px 0 8px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
+footer p{margin:0;font:500 22px/1.3 var(--serif)}
+footer small{color:var(--ink2);font-size:14px;width:100%}
+</style>
+<footer>
+  <p>Hiring for applied AI or fintech? I'd like to hear about it.</p>
+  <button class="btn" id="copy2" type="button" data-email="naten.kindekens@gmail.com">Copy email</button>
+  <small>naten.kindekens@gmail.com · © <span id="yr">2026</span> Naten Kindekens</small>
+</footer>
+</main>
+</div>
+
+<style>
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.intro{position:static}nav.toc{display:none}}
+</style>
+<script>
+{
+  const yr=document.getElementById('yr'); yr.textContent=String(new Date().getFullYear());
+  const copy=async(btn)=>{
+    const email=btn.dataset.email, label=btn.textContent;
+    let ok=false;
+    try{await navigator.clipboard.writeText(email);ok=true}catch(e){
+      try{const t=document.createElement('textarea');t.value=email;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){ok=false}
+    }
+    btn.textContent=ok?'Copied':'Email shown below';
+    setTimeout(()=>{btn.textContent=label},1800);
+  };
+  for(const id of ['copy','copy2']){const b=document.getElementById(id);b.addEventListener('click',()=>copy(b))}
+  const links=[...document.querySelectorAll('nav.toc a')];
+  const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){const i=secs.indexOf(e.target);links.forEach((l,j)=>l.setAttribute('aria-current',String(i===j)))}}},{rootMargin:'-30% 0px -60% 0px'});
+  secs.forEach(s=>s&&io.observe(s));
+}
+</script>
+</body>
+</html>
